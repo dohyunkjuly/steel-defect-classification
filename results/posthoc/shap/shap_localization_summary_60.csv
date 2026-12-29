@@ -1,0 +1,2 @@
+n_images,inside_box_ratio_mean,inside_box_ratio_std,pointing_hit_rate,top20_iou_mean,top20_iou_std,background_images
+60,0.445808,0.231283,0.5,0.208913,0.094891,12

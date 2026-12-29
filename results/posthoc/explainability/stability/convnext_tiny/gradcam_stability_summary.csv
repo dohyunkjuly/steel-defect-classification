@@ -1,0 +1,6 @@
+perturbation,prediction_consistency,cam_pearson_mean,top20_iou_mean
+gaussian_noise,0.7,0.5524,0.4766
+blur,0.7,0.4911,0.4371
+low_contrast,0.9667,0.7189,0.5586
+brightness_down,1.0,0.8833,0.6841
+jpeg,0.9667,0.8644,0.713

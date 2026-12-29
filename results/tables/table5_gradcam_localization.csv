@@ -1,0 +1,4 @@
+Model,Inside-box ratio,Pointing hit rate
+Custom CNN,0.5111 ± 0.2289,0.8333
+EfficientNetV2-S,0.3992 ± 0.2139,0.6667
+ConvNeXt-Tiny,0.5280 ± 0.2663,0.4333

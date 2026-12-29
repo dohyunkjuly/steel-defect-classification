@@ -1,0 +1,4 @@
+Model,clean,sev 1,sev 2,sev 3
+Custom CNN,0.9864,0.7706,0.5102,0.331
+EfficientNetV2-S,0.995,0.7362,0.6189,0.4863
+ConvNeXt-Tiny,0.9914,0.8603,0.6445,0.4213

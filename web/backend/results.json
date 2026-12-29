@@ -1,0 +1,74 @@
+{
+  "classes": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled-in_scale",
+    "scratches"
+  ],
+  "models": [
+    {
+      "model": "convnext_tiny",
+      "accuracy_mean": 0.9914,
+      "accuracy_std": 0.0063,
+      "macro_f1_mean": 0.9914,
+      "macro_f1_std": 0.0063,
+      "latency_ms": 1.772,
+      "size_mb": 106.2,
+      "params": 27824742,
+      "train_time_sec": 62.9,
+      "seeds": 3
+    },
+    {
+      "model": "custom_cnn",
+      "accuracy_mean": 0.9864,
+      "accuracy_std": 0.0092,
+      "macro_f1_mean": 0.9864,
+      "macro_f1_std": 0.0093,
+      "latency_ms": 0.382,
+      "size_mb": 4.5,
+      "params": 1175718,
+      "train_time_sec": 101.7,
+      "seeds": 3
+    },
+    {
+      "model": "efficientnetv2_s",
+      "accuracy_mean": 0.9951,
+      "accuracy_std": 0.0035,
+      "macro_f1_mean": 0.995,
+      "macro_f1_std": 0.0035,
+      "latency_ms": 3.997,
+      "size_mb": 77.8,
+      "params": 20185174,
+      "train_time_sec": 52.7,
+      "seeds": 3
+    }
+  ],
+  "per_class_recall": {
+    "convnext_tiny": {
+      "crazing": 1.0,
+      "inclusion": 0.9778,
+      "patches": 1.0,
+      "pitted_surface": 0.9778,
+      "rolled-in_scale": 1.0,
+      "scratches": 0.9926
+    },
+    "custom_cnn": {
+      "crazing": 1.0,
+      "inclusion": 0.9852,
+      "patches": 1.0,
+      "pitted_surface": 0.9778,
+      "rolled-in_scale": 1.0,
+      "scratches": 0.9556
+    },
+    "efficientnetv2_s": {
+      "crazing": 1.0,
+      "inclusion": 0.9778,
+      "patches": 1.0,
+      "pitted_surface": 0.9926,
+      "rolled-in_scale": 1.0,
+      "scratches": 1.0
+    }
+  }
+}

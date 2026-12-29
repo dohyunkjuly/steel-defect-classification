@@ -1,0 +1,4 @@
+Model,Avg accuracy drop
+Custom CNN,0.3930
+EfficientNetV2-S,0.3431
+ConvNeXt-Tiny,0.3094

@@ -1,0 +1,4 @@
+Model,crazing,inclusion,patches,pitted_surface,rolled-in_scale,scratches
+Custom CNN,1.0,0.9852,1.0,0.9778,1.0,0.9556
+EfficientNetV2-S,1.0,0.9778,1.0,0.9926,1.0,1.0
+ConvNeXt-Tiny,1.0,0.9778,1.0,0.9778,1.0,0.9926

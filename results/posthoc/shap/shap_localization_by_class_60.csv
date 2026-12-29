@@ -1,0 +1,7 @@
+true_class,n_images,inside_box_ratio_mean,pointing_hit_rate,top20_iou_mean
+crazing,10,0.272815,0.2,0.108571
+inclusion,10,0.428262,1.0,0.230255
+patches,10,0.50459,0.4,0.259909
+pitted_surface,10,0.754147,0.5,0.206085
+rolled-in_scale,10,0.241926,0.1,0.128774
+scratches,10,0.473105,0.8,0.319886

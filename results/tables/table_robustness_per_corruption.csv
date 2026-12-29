@@ -1,0 +1,49 @@
+model,corruption,severity,macro_f1_mean
+ConvNeXt-Tiny,blur,1,0.5365
+ConvNeXt-Tiny,blur,2,0.2452
+ConvNeXt-Tiny,blur,3,0.1829
+ConvNeXt-Tiny,brightness_down,1,0.9877
+ConvNeXt-Tiny,brightness_down,2,0.9406
+ConvNeXt-Tiny,brightness_down,3,0.7134
+ConvNeXt-Tiny,clean,0,0.9914
+ConvNeXt-Tiny,gaussian_noise,1,0.8249
+ConvNeXt-Tiny,gaussian_noise,2,0.5351
+ConvNeXt-Tiny,gaussian_noise,3,0.2303
+ConvNeXt-Tiny,jpeg,1,0.9769
+ConvNeXt-Tiny,jpeg,2,0.9189
+ConvNeXt-Tiny,jpeg,3,0.7479
+ConvNeXt-Tiny,low_contrast,1,0.9753
+ConvNeXt-Tiny,low_contrast,2,0.5829
+ConvNeXt-Tiny,low_contrast,3,0.2319
+Custom CNN,blur,1,0.539
+Custom CNN,blur,2,0.2024
+Custom CNN,blur,3,0.1408
+Custom CNN,brightness_down,1,0.9614
+Custom CNN,brightness_down,2,0.8466
+Custom CNN,brightness_down,3,0.392
+Custom CNN,clean,0,0.9864
+Custom CNN,gaussian_noise,1,0.3991
+Custom CNN,gaussian_noise,2,0.1136
+Custom CNN,gaussian_noise,3,0.0469
+Custom CNN,jpeg,1,0.9816
+Custom CNN,jpeg,2,0.9705
+Custom CNN,jpeg,3,0.8922
+Custom CNN,low_contrast,1,0.9719
+Custom CNN,low_contrast,2,0.4178
+Custom CNN,low_contrast,3,0.183
+EfficientNetV2-S,blur,1,0.6662
+EfficientNetV2-S,blur,2,0.4025
+EfficientNetV2-S,blur,3,0.3159
+EfficientNetV2-S,brightness_down,1,0.9926
+EfficientNetV2-S,brightness_down,2,0.9471
+EfficientNetV2-S,brightness_down,3,0.7175
+EfficientNetV2-S,clean,0,0.995
+EfficientNetV2-S,gaussian_noise,1,0.15
+EfficientNetV2-S,gaussian_noise,2,0.0442
+EfficientNetV2-S,gaussian_noise,3,0.0716
+EfficientNetV2-S,jpeg,1,0.8786
+EfficientNetV2-S,jpeg,2,0.7521
+EfficientNetV2-S,jpeg,3,0.625
+EfficientNetV2-S,low_contrast,1,0.9938
+EfficientNetV2-S,low_contrast,2,0.9484
+EfficientNetV2-S,low_contrast,3,0.7017

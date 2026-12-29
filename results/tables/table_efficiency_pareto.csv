@@ -1,0 +1,4 @@
+Model,macro_f1,latency_ms,size_mb
+Custom CNN,0.9864,0.382,4.5059
+EfficientNetV2-S,0.995,3.9974,77.7696
+ConvNeXt-Tiny,0.9914,1.7719,106.1847

@@ -1,0 +1,7 @@
+Class,test,train,val,total
+crazing,45,210,45,300
+inclusion,45,210,45,300
+patches,45,210,45,300
+pitted_surface,45,210,45,300
+rolled-in_scale,45,210,45,300
+scratches,45,210,45,300

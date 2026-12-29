@@ -1,0 +1,28 @@
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# dataset and training output
+data/NEU-DET
+data/NEU-DET/
+/runs/
+demo_output.png
+
+# weights are in the GitHub release, only the small CNN is committed
+pretrained/*.pt
+!pretrained/custom_cnn_seed42.pt
+
+# web
+web/backend/.venv/
+web/frontend/node_modules/
+web/frontend/.next/
+web/frontend/out/
+web/frontend/next-env.d.ts
+.env
+.env.local
+
+.DS_Store
+.vscode/
+.idea/
+*.log

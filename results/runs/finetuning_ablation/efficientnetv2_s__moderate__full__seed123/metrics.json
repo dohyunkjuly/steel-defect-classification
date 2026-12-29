@@ -1,0 +1,56 @@
+{
+  "run_name": "efficientnetv2_s__moderate__full__seed123",
+  "model": "efficientnetv2_s",
+  "augmentation": "moderate",
+  "strategy": "full",
+  "seed": 123,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "weighted_f1": 1.0,
+  "per_class": {
+    "crazing": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 45
+    },
+    "inclusion": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 45
+    },
+    "patches": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 45
+    },
+    "pitted_surface": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 45
+    },
+    "rolled-in_scale": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 45
+    },
+    "scratches": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 45
+    }
+  },
+  "train_time_sec": 53.70671195501927,
+  "epochs_trained": 22,
+  "best_epoch": 7,
+  "best_val_macro_f1": 1.0,
+  "inference_latency_ms_bs1": 4.042513000313193,
+  "model_size_mb": 77.76956844329834,
+  "total_params": 20185174,
+  "trainable_params": 20185174
+}

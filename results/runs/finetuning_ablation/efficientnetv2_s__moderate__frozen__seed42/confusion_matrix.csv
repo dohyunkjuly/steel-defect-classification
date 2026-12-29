@@ -1,0 +1,7 @@
+,pred_crazing,pred_inclusion,pred_patches,pred_pitted_surface,pred_rolled-in_scale,pred_scratches
+true_crazing,44,0,0,1,0,0
+true_inclusion,2,35,0,5,0,3
+true_patches,5,0,39,1,0,0
+true_pitted_surface,1,0,0,43,0,1
+true_rolled-in_scale,0,0,0,0,45,0
+true_scratches,0,3,0,1,1,40

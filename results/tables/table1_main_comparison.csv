@@ -1,0 +1,4 @@
+Model,Accuracy,Macro-F1,Latency (ms),Size (MB),Params (M)
+Custom CNN,0.9864 ± 0.0092,0.9864 ± 0.0093,0.38,4.5,1.18
+EfficientNetV2-S,0.9951 ± 0.0035,0.9950 ± 0.0035,4.00,77.8,20.19
+ConvNeXt-Tiny,0.9914 ± 0.0063,0.9914 ± 0.0063,1.77,106.2,27.82

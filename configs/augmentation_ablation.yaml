@@ -1,0 +1,18 @@
+# ConvNeXt-Tiny with each augmentation policy
+name: augmentation_ablation
+
+models: [convnext_tiny]
+augmentations: [none, light, moderate, strong]
+strategies: [full]
+seeds: [42, 123, 2026]
+
+train:
+  max_epochs: 80
+  patience: 15          # early stopping on val macro-F1
+  weight_decay: 1.0e-4
+  sched_factor: 0.5     # ReduceLROnPlateau
+  sched_patience: 5
+  lr:
+    custom_cnn: 1.0e-3
+    efficientnetv2_s: 3.0e-4
+    convnext_tiny: 3.0e-4

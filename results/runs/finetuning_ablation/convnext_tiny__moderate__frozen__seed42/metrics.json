@@ -1,0 +1,56 @@
+{
+  "run_name": "convnext_tiny__moderate__frozen__seed42",
+  "model": "convnext_tiny",
+  "augmentation": "moderate",
+  "strategy": "frozen",
+  "seed": 42,
+  "accuracy": 0.9592592592592593,
+  "macro_f1": 0.9593537543909157,
+  "weighted_f1": 0.9593537543909157,
+  "per_class": {
+    "crazing": {
+      "precision": 0.8653846153846154,
+      "recall": 1.0,
+      "f1": 0.9278350515463918,
+      "support": 45
+    },
+    "inclusion": {
+      "precision": 0.9777777777777777,
+      "recall": 0.9777777777777777,
+      "f1": 0.9777777777777777,
+      "support": 45
+    },
+    "patches": {
+      "precision": 0.9782608695652174,
+      "recall": 1.0,
+      "f1": 0.989010989010989,
+      "support": 45
+    },
+    "pitted_surface": {
+      "precision": 0.975609756097561,
+      "recall": 0.8888888888888888,
+      "f1": 0.9302325581395349,
+      "support": 45
+    },
+    "rolled-in_scale": {
+      "precision": 1.0,
+      "recall": 0.9111111111111111,
+      "f1": 0.9534883720930233,
+      "support": 45
+    },
+    "scratches": {
+      "precision": 0.9777777777777777,
+      "recall": 0.9777777777777777,
+      "f1": 0.9777777777777777,
+      "support": 45
+    }
+  },
+  "train_time_sec": 61.662579060997814,
+  "epochs_trained": 25,
+  "best_epoch": 10,
+  "best_val_macro_f1": 0.9962958389924682,
+  "inference_latency_ms_bs1": 1.8669632985256612,
+  "model_size_mb": 106.18472194671631,
+  "total_params": 27824742,
+  "trainable_params": 4614
+}

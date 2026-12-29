@@ -1,0 +1,56 @@
+{
+  "run_name": "convnext_tiny__light__full__seed123",
+  "model": "convnext_tiny",
+  "augmentation": "light",
+  "strategy": "full",
+  "seed": 123,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "weighted_f1": 1.0,
+  "per_class": {
+    "crazing": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 45
+    },
+    "inclusion": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 45
+    },
+    "patches": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 45
+    },
+    "pitted_surface": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 45
+    },
+    "rolled-in_scale": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 45
+    },
+    "scratches": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 45
+    }
+  },
+  "train_time_sec": 57.19134695397224,
+  "epochs_trained": 24,
+  "best_epoch": 9,
+  "best_val_macro_f1": 1.0,
+  "inference_latency_ms_bs1": 1.7366403411142528,
+  "model_size_mb": 106.18472194671631,
+  "total_params": 27824742,
+  "trainable_params": 27824742
+}

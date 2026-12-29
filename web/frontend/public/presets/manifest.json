@@ -1,0 +1,122 @@
+[
+  {
+    "file": "crazing_88.jpg",
+    "label": "crazing"
+  },
+  {
+    "file": "crazing_189.jpg",
+    "label": "crazing"
+  },
+  {
+    "file": "crazing_195.jpg",
+    "label": "crazing"
+  },
+  {
+    "file": "crazing_284.jpg",
+    "label": "crazing"
+  },
+  {
+    "file": "crazing_292.jpg",
+    "label": "crazing"
+  },
+  {
+    "file": "inclusion_3.jpg",
+    "label": "inclusion"
+  },
+  {
+    "file": "inclusion_78.jpg",
+    "label": "inclusion"
+  },
+  {
+    "file": "inclusion_82.jpg",
+    "label": "inclusion"
+  },
+  {
+    "file": "inclusion_133.jpg",
+    "label": "inclusion"
+  },
+  {
+    "file": "inclusion_184.jpg",
+    "label": "inclusion"
+  },
+  {
+    "file": "inclusion_200.jpg",
+    "label": "inclusion"
+  },
+  {
+    "file": "patches_38.jpg",
+    "label": "patches"
+  },
+  {
+    "file": "patches_46.jpg",
+    "label": "patches"
+  },
+  {
+    "file": "patches_116.jpg",
+    "label": "patches"
+  },
+  {
+    "file": "patches_140.jpg",
+    "label": "patches"
+  },
+  {
+    "file": "patches_219.jpg",
+    "label": "patches"
+  },
+  {
+    "file": "patches_246.jpg",
+    "label": "patches"
+  },
+  {
+    "file": "pitted_surface_20.jpg",
+    "label": "pitted_surface"
+  },
+  {
+    "file": "pitted_surface_47.jpg",
+    "label": "pitted_surface"
+  },
+  {
+    "file": "pitted_surface_89.jpg",
+    "label": "pitted_surface"
+  },
+  {
+    "file": "pitted_surface_219.jpg",
+    "label": "pitted_surface"
+  },
+  {
+    "file": "pitted_surface_224.jpg",
+    "label": "pitted_surface"
+  },
+  {
+    "file": "rolled-in_scale_178.jpg",
+    "label": "rolled-in_scale"
+  },
+  {
+    "file": "rolled-in_scale_181.jpg",
+    "label": "rolled-in_scale"
+  },
+  {
+    "file": "scratches_21.jpg",
+    "label": "scratches"
+  },
+  {
+    "file": "scratches_47.jpg",
+    "label": "scratches"
+  },
+  {
+    "file": "scratches_70.jpg",
+    "label": "scratches"
+  },
+  {
+    "file": "scratches_97.jpg",
+    "label": "scratches"
+  },
+  {
+    "file": "scratches_134.jpg",
+    "label": "scratches"
+  },
+  {
+    "file": "scratches_195.jpg",
+    "label": "scratches"
+  }
+]

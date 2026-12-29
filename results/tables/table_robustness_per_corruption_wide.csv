@@ -1,0 +1,16 @@
+model,corruption,sev 1,sev 2,sev 3
+ConvNeXt-Tiny,blur,0.5365,0.2452,0.1829
+ConvNeXt-Tiny,brightness_down,0.9877,0.9406,0.7134
+ConvNeXt-Tiny,gaussian_noise,0.8249,0.5351,0.2303
+ConvNeXt-Tiny,jpeg,0.9769,0.9189,0.7479
+ConvNeXt-Tiny,low_contrast,0.9753,0.5829,0.2319
+Custom CNN,blur,0.539,0.2024,0.1408
+Custom CNN,brightness_down,0.9614,0.8466,0.392
+Custom CNN,gaussian_noise,0.3991,0.1136,0.0469
+Custom CNN,jpeg,0.9816,0.9705,0.8922
+Custom CNN,low_contrast,0.9719,0.4178,0.183
+EfficientNetV2-S,blur,0.6662,0.4025,0.3159
+EfficientNetV2-S,brightness_down,0.9926,0.9471,0.7175
+EfficientNetV2-S,gaussian_noise,0.15,0.0442,0.0716
+EfficientNetV2-S,jpeg,0.8786,0.7521,0.625
+EfficientNetV2-S,low_contrast,0.9938,0.9484,0.7017

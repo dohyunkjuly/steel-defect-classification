@@ -1,0 +1,19 @@
+model,true_class,crazing,inclusion,patches,pitted_surface,rolled-in_scale,scratches
+Custom CNN,crazing,1.0,0.0,0.0,0.0,0.0,0.0
+Custom CNN,inclusion,0.0,0.9852,0.0,0.0148,0.0,0.0
+Custom CNN,patches,0.0,0.0,1.0,0.0,0.0,0.0
+Custom CNN,pitted_surface,0.0,0.0074,0.0074,0.9778,0.0,0.0074
+Custom CNN,rolled-in_scale,0.0,0.0,0.0,0.0,1.0,0.0
+Custom CNN,scratches,0.0,0.0222,0.0074,0.0148,0.0,0.9556
+EfficientNetV2-S,crazing,1.0,0.0,0.0,0.0,0.0,0.0
+EfficientNetV2-S,inclusion,0.0,0.9778,0.0,0.0148,0.0,0.0074
+EfficientNetV2-S,patches,0.0,0.0,1.0,0.0,0.0,0.0
+EfficientNetV2-S,pitted_surface,0.0074,0.0,0.0,0.9926,0.0,0.0
+EfficientNetV2-S,rolled-in_scale,0.0,0.0,0.0,0.0,1.0,0.0
+EfficientNetV2-S,scratches,0.0,0.0,0.0,0.0,0.0,1.0
+ConvNeXt-Tiny,crazing,1.0,0.0,0.0,0.0,0.0,0.0
+ConvNeXt-Tiny,inclusion,0.0,0.9778,0.0,0.0074,0.0,0.0148
+ConvNeXt-Tiny,patches,0.0,0.0,1.0,0.0,0.0,0.0
+ConvNeXt-Tiny,pitted_surface,0.0,0.0222,0.0,0.9778,0.0,0.0
+ConvNeXt-Tiny,rolled-in_scale,0.0,0.0,0.0,0.0,1.0,0.0
+ConvNeXt-Tiny,scratches,0.0,0.0074,0.0,0.0,0.0,0.9926

@@ -1,0 +1,4 @@
+Model,mean,std
+Custom CNN,0.9864,0.0093
+EfficientNetV2-S,0.995,0.0035
+ConvNeXt-Tiny,0.9914,0.0063

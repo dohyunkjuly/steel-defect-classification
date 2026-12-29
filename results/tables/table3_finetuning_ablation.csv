@@ -1,0 +1,7 @@
+Model,Strategy,Macro-F1,Trainable params (M),Avg epochs,Latency (ms)
+EfficientNetV2-S,frozen,0.8936 ± 0.0125,0.01,76.7,4.01
+EfficientNetV2-S,partial,0.9803 ± 0.0125,10.39,21.7,3.99
+EfficientNetV2-S,full,0.9950 ± 0.0035,20.19,21.3,4.03
+ConvNeXt-Tiny,frozen,0.9790 ± 0.0142,0.00,31.0,1.87
+ConvNeXt-Tiny,partial,1.0000 ± 0.0000,18.47,18.0,1.87
+ConvNeXt-Tiny,full,0.9914 ± 0.0063,27.82,24.3,1.73
